@@ -1,5 +1,5 @@
 <h1 align="center">Muhammad Akash Waris</h1>
-<p align="center"><b>Network Security · Zero Trust Architecture · IoT/Smart Home Security · Web AppSec</b></p>
+<p align="center"><b>Network Security · Zero Trust Architecture · IoT & Smart Home Security · DFIR</b></p>
 
 <p align="center">
   <a href="mailto:akashwaris.cybersec@gmail.com">
@@ -17,16 +17,13 @@
 
 ## About
 
-B.S. Cybersecurity student at FAST NUCES Islamabad (2023–2027), CompTIA Pentest+ certified. I work across network security, zero trust architecture, and IoT/smart home security, with a background in web application penetration testing and digital forensics.
-
-Co-founder of **VulnFox**, a penetration testing micro-agency focused on AI-built and vibe-coded web applications. I also take on independent freelance security work.
+B.S. Cybersecurity student at FAST NUCES Islamabad (2023–2027), CompTIA Pentest+ certified, TryHackMe Top 1% globally. I work across network security, zero trust architecture, and IoT/smart home security, with a background in digital forensics.
 
 **Current focus areas**
 - Zero Trust Architecture — segmentation, policy enforcement, identity-based access
 - IoT & smart home security — device fingerprinting, protocol analysis, firmware/network exposure
 - Network security — traffic analysis, intrusion detection, anomaly detection
 - Digital forensics & incident response (DFIR)
-- Web application penetration testing (OWASP Top 10)
 
 ---
 
@@ -49,17 +46,45 @@ AI-driven malware analysis platform that reduces triage time from hours to minut
 
 ## Technical Toolkit
 
-**Network Security & IoT**
-`Wireshark` `Zeek` `Nmap` `JA3/JA3S Fingerprinting` `WireGuard` `Suricata`
+<table>
+<tr>
+<td valign="top" width="33%">
 
-**Web AppSec / Pentest**
-`Burp Suite` `sqlmap` `Gobuster` `wfuzz`
+**🛰️ Network Security & IoT**
+<p>
+<img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" /><br/>
+<img src="https://img.shields.io/badge/Zeek_NIDS-00599C?style=for-the-badge&logo=nmap&logoColor=white" /><br/>
+<img src="https://img.shields.io/badge/Nmap-000000?style=for-the-badge&logo=nmap&logoColor=00ff88" /><br/>
+<img src="https://img.shields.io/badge/JA3_Fingerprinting-4A154B?style=for-the-badge&logoColor=white&logo=target" /><br/>
+<img src="https://img.shields.io/badge/WireGuard-88171A?style=for-the-badge&logo=wireguard&logoColor=white" /><br/>
+<img src="https://img.shields.io/badge/Suricata-CC0000?style=for-the-badge&logoColor=white&logo=shieldsdotio" />
+</p>
 
-**Digital Forensics**
-`Autopsy` `NetworkMiner` `Brim` `Wireshark`
+</td>
+<td valign="top" width="33%">
 
-**Languages**
-`Python` `C++`
+**🔍 Digital Forensics**
+<p>
+<img src="https://img.shields.io/badge/Autopsy-2E3440?style=for-the-badge&logoColor=white&logo=search" /><br/>
+<img src="https://img.shields.io/badge/NetworkMiner-005571?style=for-the-badge&logoColor=white&logo=ethernet" /><br/>
+<img src="https://img.shields.io/badge/Brim-000000?style=for-the-badge&logoColor=00ff88&logo=databricks" /><br/>
+<img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" />
+</p>
+
+</td>
+<td valign="top" width="33%">
+
+**⚙️ Core Stack**
+<p>
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" /><br/>
+<img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" /><br/>
+<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" /><br/>
+<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
+</p>
+
+</td>
+</tr>
+</table>
 
 ---
 
