@@ -1,101 +1,56 @@
 <h1 align="center">Muhammad Akash Waris</h1>
-<p align="center"><b>Network Security · Zero Trust Architecture · IoT & Smart Home Security · DFIR</b></p>
 
 <p align="center">
-  <a href="mailto:akashwaris.cybersec@gmail.com">
-    <img src="https://img.shields.io/badge/Email-akashwaris.cybersec%40gmail.com-0d1117?style=flat-square&logo=gmail&logoColor=EA4335&labelColor=161b22" />
-  </a>
-  <a href="https://www.linkedin.com/in/muhammad-akash-waris-cyber">
-    <img src="https://img.shields.io/badge/LinkedIn-Muhammad_Akash_Waris-0d1117?style=flat-square&logo=linkedin&logoColor=0A66C2&labelColor=161b22" />
-  </a>
-  <a href="https://tryhackme.com/p/XORgeist">
-    <img src="https://img.shields.io/badge/TryHackMe-Top_1%25_Global-0d1117?style=flat-square&logo=tryhackme&logoColor=C11111&labelColor=161b22" />
-  </a>
+  <b>Network and Zero Trust security engineer.</b><br/>
+  I harden Linux servers, fix Nginx and SSL, build WireGuard and IPsec VPNs, and design Zero Trust access.
+</p>
+
+<p align="center">
+  <a href="https://waris206.github.io/Portfolio/"><img src="https://img.shields.io/badge/Portfolio-waris206.github.io-4fe0b6?style=flat-square&labelColor=0a0d11" alt="Portfolio"/></a>
+  <a href="https://www.upwork.com/freelancers/~013695d0869d0cc8f7"><img src="https://img.shields.io/badge/Hire_me-Upwork-14a800?style=flat-square&logo=upwork&logoColor=white&labelColor=0a0d11" alt="Upwork"/></a>
+  <a href="https://www.linkedin.com/in/muhammad-akash-waris-cyber"><img src="https://img.shields.io/badge/LinkedIn-Muhammad_Akash_Waris-0A66C2?style=flat-square&logo=linkedin&logoColor=white&labelColor=0a0d11" alt="LinkedIn"/></a>
+  <a href="https://tryhackme.com/p/XORgeist"><img src="https://img.shields.io/badge/TryHackMe-Top_1%25-C11111?style=flat-square&logo=tryhackme&logoColor=white&labelColor=0a0d11" alt="TryHackMe"/></a>
 </p>
 
 ---
 
-## About
+### Now
 
-B.S. Cybersecurity student at FAST NUCES Islamabad (2023–2027), CompTIA Pentest+ certified, TryHackMe Top 1% globally. I work across network security, zero trust architecture, and IoT/smart home security, with a background in digital forensics.
+- **Zero Trust Security Intern at Protect Lab**, applying NIST SP 800-207 to smart home digital twins.
+- **Final year, BS Cyber Security at FAST NUCES Islamabad** (2027), CGPA 3.65, Dean's List 5 of 6 semesters.
+- **Co-founder of VulnFox**, and team lead of the **Binary Beasts** CTF team.
+- **Taking freelance work** on Linux hardening, Nginx and SSL, VPNs, firewalls and security reviews. [Upwork profile](https://www.upwork.com/freelancers/~013695d0869d0cc8f7).
 
-**Current focus areas**
-- Zero Trust Architecture — segmentation, policy enforcement, identity-based access
-- IoT & smart home security — device fingerprinting, protocol analysis, firmware/network exposure
-- Network security — traffic analysis, intrusion detection, anomaly detection
-- Digital forensics & incident response (DFIR)
+### Selected work
 
----
+| Project | What it is | Measured result |
+|---|---|---|
+| [**Certus TwinGuard**](https://github.com/waris206/Certus_twinguard) | Zero Trust architecture for smart homes where a digital twin of the home's physical state is part of every access decision. Rust, Python, QUIC, ProVerif. Final year research, lead architect. | 0 of 65 attack unlocks executed on the held lock, 16 of 16 ProVerif queries true, 221 tests |
+| [**ThreatLens**](https://github.com/waris206/ThreatLens) | Malware and phishing triage. A fixed 0 to 100 risk score from PE, signature, YARA-Lite and hash reputation checks, explained by AI agents that cannot override it. | 5 rule families, 70+ AV engines via VirusTotal |
+| [**HearthGuard**](https://github.com/waris206/HearthGuard) | MCP server that investigates suspicious smart home activity and proposes a response only after a human confirms. Amazon Developer Hackathon 2026. | 4 MCP tools, 48 tests |
+| [**Zero Trust WireGuard VPN Control Plane**](https://github.com/habib-here/Automated-Zero-Trust-WireGuard-VPN-Control-Plane) | FastAPI control plane for WireGuard with MFA, roles, lockout and automatic IP management. Team project. | 15 min tokens, TOTP MFA, 3 roles |
+| [**Defense in Depth Network**](https://github.com/waris206/Defense-in-Depth-Network-Security-Architecture) | Segmented enterprise network in GNS3: pfSense, VLANs, Nginx WAF, ClamAV, Zeek and ELK. | 4 zones, 5 security layers |
 
-## Featured Project
+Case studies and a five slide brief for each project are on my [portfolio](https://waris206.github.io/Portfolio/).
 
-### ThreatLens — AI Malware Triage Platform
+### Tools I maintain
 
-AI-driven malware analysis platform that reduces triage time from hours to minutes. Ingests suspicious samples, runs multi-signal behavioral analysis, and generates structured threat intelligence output for analyst workflows.
+[NetGuard Audit Toolkit](https://github.com/waris206/Netguard-audit-toolkit) (Linux posture audit) · [WebTrust Security Snapshot](https://github.com/waris206/WebTrust-Security-Snapshot) (domain, TLS and header grading) · [Email Security Analyzer](https://github.com/waris206/Email-Security-Analyzer) (SPF, DKIM, DMARC from .eml) · [PromptShield](https://github.com/waris206/PromptShield) (LLM app security testing) · [Applied Network Security labs](https://github.com/waris206/Applied-Network-Security) · [Binary Beasts CTF writeups](https://github.com/waris206/Binary_Beasts-CTF-Writeups)
 
-- Multi-signal behavioral analysis engine
-- AI-generated threat summaries
-- Modular, extensible detection architecture
-- Analyst-first output (JSON + Markdown reporting)
+### Toolkit
 
-`Python` · `REST API` · `LLM Integration` · `Threat Intelligence`
-
-**Latest release:** v2.0 "Swarm Protocol"
-
----
-
-## Technical Toolkit
-
-<table>
-<tr>
-<td valign="top" width="33%">
-
-**🛰️ Network Security & IoT**
-<p>
-<img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" /><br/>
-<img src="https://img.shields.io/badge/Zeek_NIDS-00599C?style=for-the-badge&logo=nmap&logoColor=white" /><br/>
-<img src="https://img.shields.io/badge/Nmap-000000?style=for-the-badge&logo=nmap&logoColor=00ff88" /><br/>
-<img src="https://img.shields.io/badge/JA3_Fingerprinting-4A154B?style=for-the-badge&logoColor=white&logo=target" /><br/>
-<img src="https://img.shields.io/badge/WireGuard-88171A?style=for-the-badge&logo=wireguard&logoColor=white" /><br/>
-<img src="https://img.shields.io/badge/Suricata-CC0000?style=for-the-badge&logoColor=white&logo=shieldsdotio" />
-</p>
-
-</td>
-<td valign="top" width="33%">
-
-**🔍 Digital Forensics**
-<p>
-<img src="https://img.shields.io/badge/Autopsy-2E3440?style=for-the-badge&logoColor=white&logo=search" /><br/>
-<img src="https://img.shields.io/badge/NetworkMiner-005571?style=for-the-badge&logoColor=white&logo=ethernet" /><br/>
-<img src="https://img.shields.io/badge/Brim-000000?style=for-the-badge&logoColor=00ff88&logo=databricks" /><br/>
-<img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" />
-</p>
-
-</td>
-<td valign="top" width="33%">
-
-**⚙️ Core Stack**
-<p>
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" /><br/>
-<img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" /><br/>
-<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" /><br/>
-<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-</p>
-
-</td>
-</tr>
-</table>
-
----
-
-## Contact
-
-| | |
+| Area | Tools |
 |---|---|
-| Email | akashwaris.cybersec@gmail.com |
-| LinkedIn | [Muhammad Akash Waris](https://www.linkedin.com/in/muhammad-akash-waris-cyber) |
-| TryHackMe | [XORgeist](https://tryhackme.com/p/XORgeist) |
+| Networks and VPN | pfSense, OPNsense, MikroTik, WireGuard, IPsec, OpenVPN, VLANs |
+| Servers | Ubuntu, Debian, Nginx, Docker, SSH, UFW, Fail2Ban |
+| Detection and forensics | Zeek, Suricata, ELK, Wireshark, Autopsy, NetworkMiner |
+| Offensive testing | Nmap, Burp Suite, CTF exploitation |
+| Code | Python, Bash, Rust, C++, JavaScript, SQL |
+
+### Certifications
+
+CompTIA PenTest+ · TryHackMe Jr Penetration Tester, top 1% globally · Google Cybersecurity Certificate
 
 ---
 
-<sub>All security work is conducted within legal and ethical boundaries, with explicit authorization. Content shared here is for educational and defensive purposes only.</sub>
+<sub>Lab and course builds are personal or team projects, not client work. All security testing is done only with explicit authorisation.</sub>
