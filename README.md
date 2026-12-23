@@ -25,7 +25,7 @@
 
 | Project | What it is | Measured result |
 |---|---|---|
-| [**Certus TwinGuard**](https://github.com/waris206/Certus_twinguard) | Zero Trust architecture for smart homes where a digital twin of the home's physical state is part of every access decision. Rust, Python, QUIC, ProVerif. Final year research, lead architect. | 0 of 65 attack unlocks executed on the held lock, 16 of 16 ProVerif queries true, 221 tests |
+| [**Certus TwinGuard**](https://github.com/waris206/Certus_twinguard) | Zero Trust architecture for smart homes where a digital twin of the home's physical state is part of every access decision. Rust, Python, QUIC, ProVerif. Final year research, co-author and lead architect; manuscript submitted to *Computer Networks*. | 0 of 65 attack unlocks executed on the held lock, 16 of 16 ProVerif queries true, 221 tests |
 | [**ThreatLens**](https://github.com/waris206/ThreatLens) | VulnFox's first product, in private preview (public repo is v3.0). Malware and phishing triage. A fixed 0 to 100 risk score from PE, signature, YARA-Lite and hash reputation checks, explained by AI agents that cannot override it. | 5 rule families, 70+ AV engines via VirusTotal |
 | [**HearthGuard**](https://github.com/waris206/HearthGuard) | MCP server that investigates suspicious smart home activity and proposes a response only after a human confirms. Amazon Developer Hackathon 2026. | 4 MCP tools, 48 tests |
 | [**Zero Trust WireGuard VPN Control Plane**](https://github.com/habib-here/Automated-Zero-Trust-WireGuard-VPN-Control-Plane) | FastAPI control plane for WireGuard with MFA, roles, lockout and automatic IP management. Team project. | 15 min tokens, TOTP MFA, 3 roles |
@@ -44,12 +44,14 @@ Case studies and a five slide brief for each project are on my [portfolio](https
 | Networks and VPN | pfSense, OPNsense, MikroTik, WireGuard, IPsec, OpenVPN, VLANs |
 | Servers | Ubuntu, Debian, Nginx, Docker, SSH, UFW, Fail2Ban |
 | Detection and forensics | Zeek, Suricata, ELK, Wireshark, Autopsy, NetworkMiner |
-| Offensive testing | Nmap, Burp Suite, CTF exploitation |
+| Testing and analysis | Nmap, Burp Suite, HTTP Toolkit, Volatility |
 | Code | Python, Bash, Rust, C++, JavaScript, SQL |
 
 ### Certifications
 
-CompTIA PenTest+ · TryHackMe Jr Penetration Tester, top 1% globally · Google Cybersecurity Certificate
+Google Cybersecurity Professional Certificate · Cisco Ethical Hacker · TryHackMe Junior Penetration Tester · TryHackMe SOC Level 1 · LetsDefend SOC Analyst · AWS Academy AWS Essentials
+
+TryHackMe top 1% globally · Dean's List in 5 of 6 semesters
 
 ---
 
