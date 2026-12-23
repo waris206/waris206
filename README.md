@@ -18,7 +18,7 @@
 
 - **Zero Trust Security Intern at Protect Lab**, applying NIST SP 800-207 to smart home digital twins.
 - **Final year, BS Cyber Security at FAST NUCES Islamabad** (2027), CGPA 3.65, Dean's List 5 of 6 semesters.
-- **Co-founder of VulnFox**, and team lead of the **Binary Beasts** CTF team.
+- **Co-founder of [VulnFox](https://vulnfox.com/)**, a network security company, and team lead of the **Binary Beasts** CTF team.
 - **Taking freelance work** on Linux hardening, Nginx and SSL, VPNs, firewalls and security reviews. [Upwork profile](https://www.upwork.com/freelancers/~013695d0869d0cc8f7).
 
 ### Selected work
