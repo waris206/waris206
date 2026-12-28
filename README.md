@@ -7,7 +7,6 @@
 
 <p align="center">
   <a href="https://waris206.github.io/Portfolio/"><img src="https://img.shields.io/badge/Portfolio-waris206.github.io-4fe0b6?style=for-the-badge&labelColor=0a0d11" alt="Portfolio"/></a>
-  <a href="https://www.upwork.com/freelancers/~013695d0869d0cc8f7"><img src="https://img.shields.io/badge/Hire_me-Upwork-14a800?style=for-the-badge&logo=upwork&logoColor=white&labelColor=0a0d11" alt="Upwork"/></a>
   <a href="https://www.linkedin.com/in/muhammad-akash-waris-cyber"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0a0d11" alt="LinkedIn"/></a>
   <a href="https://tryhackme.com/p/XORgeist"><img src="https://img.shields.io/badge/TryHackMe-Top_1%25-C11111?style=for-the-badge&logo=tryhackme&logoColor=white&labelColor=0a0d11" alt="TryHackMe top 1%"/></a>
 </p>
